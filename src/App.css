@@ -1,0 +1,212 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  color: #111;
+}
+
+/* Top Bar */
+
+.top-bar {
+  height: 35px;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.top-links {
+  display: flex;
+  gap: 35px;
+}
+
+/* Main Header */
+
+.main-header {
+  padding-top: 28px;
+  padding-bottom: 35px;
+}
+
+.store-logo {
+  width: 58px;
+  height: 58px;
+  background: #73bce9;
+  color: white;
+  border-radius: 12px;
+  font-size: 48px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 58px;
+}
+
+.search-box {
+  height: 56px;
+}
+
+.search-box input {
+  background: #f6f6f6;
+  border: none;
+  padding-left: 18px;
+  font-size: 16px;
+}
+
+.search-btn {
+  background: #73bce9;
+  color: white;
+  width: 165px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.search-btn:hover,
+.hero-btn:hover {
+  background: #5ba9dc;
+  color: white;
+}
+
+.cart-text {
+  font-size: 16px;
+}
+
+/* Navigation */
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0 35px;
+}
+
+.navigation a {
+  text-decoration: none;
+  color: #111;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.navigation a.active {
+  color: #73bce9;
+}
+
+/* Hero Section */
+
+.hero-section {
+  height: 520px;
+  background: #f5f5f5;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero-content {
+  width: 58%;
+  padding-left: 8%;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-size: 65px;
+  font-weight: 300;
+  line-height: 1.38;
+  color: #111;
+  margin-bottom: 30px;
+}
+
+.hero-btn {
+  background: #73bce9;
+  color: white;
+  width: 208px;
+  height: 58px;
+  font-weight: bold;
+}
+
+.hero-image {
+  width: 50%;
+  height: 100%;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Slider Buttons */
+
+.slider-buttons {
+  position: absolute;
+  bottom: 35px;
+  right: 45px;
+  z-index: 3;
+  display: flex;
+  gap: 20px;
+}
+
+.slider-buttons button {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .top-bar {
+    font-size: 10px;
+  }
+
+  .top-links {
+    gap: 10px;
+  }
+
+  .main-header {
+    text-align: center;
+  }
+
+  .store-logo {
+    margin: 0 auto 20px;
+  }
+
+  .cart-text {
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .navigation {
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+  }
+
+  .navigation a {
+    font-size: 12px;
+  }
+
+  .hero-section {
+    height: 400px;
+  }
+
+  .hero-content {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 30px;
+  }
+
+  .hero-image {
+    opacity: 0.35;
+    width: 100%;
+  }
+}
